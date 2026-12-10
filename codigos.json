@@ -2059,7 +2059,8 @@
   },
   "ESS-4PU7-HQFB-FPR9": {
     "dispositivos": [
-      "dev_1796893886668_rywtagpsq"
+      "dev_1796893886668_rywtagpsq",
+      "dev_1796894719450_ai386u9ft"
     ],
     "criadoEm": "2026-12-10T09:10:46.205Z",
     "activadoEm": "2026-12-10T09:11:27.879Z"
