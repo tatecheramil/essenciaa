@@ -2074,8 +2074,10 @@
     "activadoEm": "2026-12-11T10:12:30.866Z"
   },
   "ESS-HYEY-9DSA-YLZJ": {
-    "dispositivos": [],
+    "dispositivos": [
+      "dev_1797103935870_syjvxwyqc"
+    ],
     "criadoEm": "2026-12-12T11:17:18.526Z",
-    "activadoEm": null
+    "activadoEm": "2026-12-12T19:32:17.068Z"
   }
 }
