@@ -2082,9 +2082,11 @@
     "activadoEm": "2026-12-12T19:32:17.068Z"
   },
   "ESS-LKPF-EJ28-WGVH": {
-    "dispositivos": [],
+    "dispositivos": [
+      "dev_1798023310414_fd5z9ir1e"
+    ],
     "criadoEm": "2026-12-23T10:04:53.183Z",
-    "activadoEm": null
+    "activadoEm": "2026-12-23T10:55:11.590Z"
   },
   "ESS-SEJ6-RQSQ-RX39": {
     "dispositivos": [],
