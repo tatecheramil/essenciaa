@@ -2080,5 +2080,10 @@
     ],
     "criadoEm": "2026-12-12T11:17:18.526Z",
     "activadoEm": "2026-12-12T19:32:17.068Z"
+  },
+  "ESS-LKPF-EJ28-WGVH": {
+    "dispositivos": [],
+    "criadoEm": "2026-12-23T10:04:53.183Z",
+    "activadoEm": null
   }
 }
